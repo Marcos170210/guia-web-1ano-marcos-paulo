@@ -1,0 +1,73 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Guia Profissional de Desenvolvimento Web</title>
+	<link rel="stylesheet" href="css/styles.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+		<a class="skip-link" href="#main">Pular para o conteúdo</a>
+		<header class="header" role="banner">
+		<nav class="nav" aria-label="Menu principal">
+			<div class="logo" tabindex="0">
+				<img src="assets/logo.svg" alt="Logo Guia Web" style="height:40px;vertical-align:middle;">
+				<span class="title">Guia Profissional de Desenvolvimento Web</span>
+			</div>
+			<button class="menu-toggle" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+				<span></span><span></span><span></span>
+			</button>
+			<ul id="menu" class="menu">
+				<li><a href="index.html">Início</a></li>
+				<li><a href="tecnologias.html">Tecnologias</a></li>
+				<li><a href="boas-praticas.html">Boas Práticas</a></li>
+				<li><a href="fluxo.html">Fluxograma</a></li>
+				<li><a href="quiz.html">Quiz</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main id="main" tabindex="-1">
+		<section class="hero" aria-label="Introdução">
+			<h1>Guia Profissional de Desenvolvimento Web</h1>
+			<p>Aprenda os fundamentos, boas práticas e tecnologias essenciais para criar projetos web modernos e profissionais.</p>
+			<a href="tecnologias.html" class="btn-primary">Começar</a>
+		</section>
+		<section class="cards" aria-label="O que é HTML, CSS e JavaScript?">
+			<h2>O que é HTML, CSS e JavaScript?</h2>
+			<div class="card-grid">
+				<article class="card" tabindex="0">
+					<h3>HTML</h3>
+					<p>HTML (HyperText Markup Language) é a linguagem de marcação usada para estruturar o conteúdo de páginas web.</p>
+					<pre><code>&lt;h1&gt;Título&lt;/h1&gt;</code></pre>
+					<p><strong>Quando usar:</strong> Sempre que precisar estruturar textos, imagens, links e outros elementos em uma página.</p>
+				</article>
+				<article class="card" tabindex="0">
+					<h3>CSS</h3>
+					<p>CSS (Cascading Style Sheets) é a linguagem de estilos que define cores, fontes, espaçamentos e o layout das páginas web.</p>
+					<pre><code>h1 { color: #2563EB; }</code></pre>
+					<p><strong>Quando usar:</strong> Para personalizar o visual e tornar o site mais atraente e responsivo.</p>
+				</article>
+				<article class="card" tabindex="0">
+					<h3>JavaScript</h3>
+					<p>JavaScript é a linguagem de programação que adiciona interatividade e dinamicidade às páginas web.</p>
+					<pre><code>document.querySelector('h1').textContent = 'Olá!';</code></pre>
+					<p><strong>Quando usar:</strong> Para criar menus, animações, validações e recursos interativos.</p>
+				</article>
+			</div>
+		</section>
+	</main>
+	<footer class="footer" role="contentinfo">
+		<nav aria-label="Links do rodapé">
+			<a href="tecnologias.html">Tecnologias</a> |
+			<a href="boas-praticas.html">Boas Práticas</a> |
+			<a href="fluxo.html">Fluxograma</a> |
+			<a href="quiz.html">Quiz</a>
+		</nav>
+		<p>Créditos: Marcos Paulo &copy; 2025</p>
+	</footer>
+	<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+/* Identidade visual e variáveis */
+:root {
+  --color-primary: #2563EB;
+  --color-secondary: #10B981;
+  --color-neutral-900: #111827;
+  --color-neutral-100: #F3F4F6;
+  --color-border: #E5E7EB;
+  --font-title: 'Poppins', sans-serif;
+  --font-text: 'Inter', sans-serif;
+  --max-width: 1100px;
+  --header-height: 64px;
+}
+
+/* Tema escuro */
+:root[data-theme='dark'] {
+  --color-neutral-900: #E6EEF8; /* text light */
+  --color-neutral-100: #0B1220; /* background dark */
+  --color-border: #1F2937;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-text);
+  background: var(--color-neutral-100);
+  color: var(--color-neutral-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* Skip link for keyboard users */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  padding: .5rem .75rem;
+  background: var(--color-primary);
+  color: white;
+  border-radius: 4px;
+  z-index: 9999;
+}
+
+/* Header / Nav */
+.header { position: fixed; inset: 0 0 auto 0; top: 0; left: 0; right: 0; background: var(--color-neutral-100); border-bottom: 1px solid var(--color-border); z-index: 60; }
+.nav { max-width: var(--max-width); margin: 0 auto; height: var(--header-height); display: flex; align-items: center; gap: 1rem; padding: 0 1rem; }
+.logo { display: flex; align-items: center; gap: .5rem; font-family: var(--font-title); font-weight:700; color: var(--color-primary); }
+.logo img { display:inline-block; }
+.title { font-size: 1rem; }
+
+.menu { list-style:none; margin:0; padding:0; display:flex; gap:1rem; align-items:center; }
+.menu li a { color: inherit; text-decoration:none; padding:.5rem .6rem; border-radius:4px; }
+.menu li a:focus, .menu li a:hover { outline: none; background: rgba(37,99,235,0.08); }
+
+.menu-toggle { display:none; background:none; border:0; width:40px; height:40px; align-items:center; justify-content:center; cursor:pointer; }
+.menu-toggle span { display:block; width:20px; height:2px; background:var(--color-neutral-900); margin:4px 0; transition:transform .2s ease, opacity .2s ease; }
+
+/* Main layout */
+main { max-width: var(--max-width); margin: calc(var(--header-height) + 1rem) auto 4rem; padding: 1rem; }
+
+.hero { padding: 3rem 1rem; background: linear-gradient(180deg, rgba(37,99,235,0.06), transparent); border-radius: 10px; text-align: left; }
+.hero h1 { font-family: var(--font-title); font-size: 2rem; margin: 0 0 .5rem; color: var(--color-primary); }
+.hero p { margin: 0 0 1rem; color: rgba(17,24,39,0.85); }
+.btn-primary { display:inline-block; background:var(--color-primary); color:white; padding:.65rem 1rem; border-radius:6px; text-decoration:none; font-weight:600; }
+.btn-primary:focus { outline:3px solid rgba(37,99,235,0.25); }
+
+/* Cards */
+.cards h2 { margin-top: 2rem; }
+.card-grid { display:grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+.card { background: white; padding: 1rem; border: 1px solid var(--color-border); border-radius:8px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }
+.card h3 { margin:0 0 .5rem; font-family: var(--font-title); }
+.card pre { background: #0f1724; color: #f8fafc; padding: .5rem; border-radius:6px; overflow:auto; }
+.card code { font-family: monospace; font-size: .95rem; }
+
+/* Footer */
+.footer { border-top:1px solid var(--color-border); padding:1rem; text-align:center; color: rgba(17,24,39,0.8); background: transparent; }
+
+/* Responsive */
+@media (min-width: 640px) {
+  .card-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .menu { position: absolute; top: var(--header-height); left: 0; right: 0; background: var(--color-neutral-100); flex-direction: column; display: none; padding: .5rem 1rem; border-bottom: 1px solid var(--color-border); }
+  .menu.open { display:flex; }
+  .menu-toggle { display:flex; }
+  .nav { padding: 0 0.5rem; }
+  main { margin-top: calc(var(--header-height) + 0.5rem); }
+}
+
+/* Focus styles */
+:focus { outline: 3px solid rgba(37,99,235,0.18); outline-offset: 2px; }
+
+/* prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
